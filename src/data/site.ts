@@ -72,7 +72,7 @@ const teaching: [string, string, string, string][] = [
 const researchRoles: [string, string, string, string][] = [
   ["2026 – now", "Research Assistant", "Northeastern Marine Science Center · Contract", "NLP methods in marine sciences to model oceans."],
   ["2025 – 2026", "Research Assistant", "Northeastern College of Engineering · Part-time", "NLP methods in autonomous semiconductor manufacturing."],
-  ["2024 – now", "Research Scientist", "Skinapse Labs", "Founding technical staff at an AI dermatology startup, leading lesion classification models."],
+  ["2024 – 2026", "Machine Learning Scientist", "Skinapse Labs", "Founding technical staff at an AI dermatology startup, led lesion classification models."],
 ];
 
 // [group, items]: shown as a spec table on the Experience page
