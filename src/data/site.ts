@@ -6,7 +6,7 @@ export const contact = {
   name: "Gordon Bie",
   email: "gordonbie2@gmail.com",
   cv: "/Bie_Gordon_CV.pdf",
-  resume: "/Bie_Gordon_Resume.pdf", // add this file to /public
+  resume: "/Bie_Gordon_Resume.pdf",
   linkedin: "https://www.linkedin.com/in/gordon-bie/",
   github: "https://github.com/GordonBie123",
 };
@@ -36,7 +36,7 @@ const about = {
 // [name, one line on what it is, link, label on the right] — the "More Links!" list at the bottom of About.
 // PDFs and profiles open in a new tab; the email row opens the mail app.
 const links: [string, string, string, string][] = [
-  ["CV", "For research!", contact.cv, "PDF"],
+  // ["CV", "For research!", contact.cv, "PDF"],   // hidden until the CV is ready
   ["Resume", "For industry!", contact.resume, "PDF"],
   ["Email", contact.email, `mailto:${contact.email}`, "Write"],
   ["LinkedIn", contact.linkedin.replace(/^https:\/\/(www\.)?/, "").replace(/\/$/, ""), contact.linkedin, "Profile"],
