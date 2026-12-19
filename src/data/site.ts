@@ -19,7 +19,7 @@ export const LAMBDA = [4.8, 3.7, 2.6, 1.4, 0];
 // "eigenvalues" links to /eigenvalues, a short explainer for anyone curious.
 export const captions = {
   hello: "Hi, I'm Gordon.",
-  done: 'My <a href="/eigenvalues">eigenvalues</a>.',
+  done: '<a href="/eigenvalues">This is me.</a>',
 };
 
 const about = {
